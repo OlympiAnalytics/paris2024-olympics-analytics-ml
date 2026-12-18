@@ -3,7 +3,7 @@
 import gradio as gr
 
 from data import load_data
-from tabs import tab1_overview, tab2_global
+from tabs import tab1_overview, tab2_global, tab3_athletes, tab4_arena
 
 
 def build_app() -> gr.Blocks:
@@ -56,15 +56,9 @@ def build_app() -> gr.Blocks:
             with gr.Tab("Global Analysis"):
                 tab2_global.build(data, noc_filter, sport_filter, medal_filter)
             with gr.Tab("Athlete Profiles"):
-                gr.Markdown(
-                    "Tab 3 placeholder - athlete profiles and performance analytics "
-                    "will be added separately."
-                )
+                tab3_athletes.build(data, noc_filter, sport_filter, medal_filter)
             with gr.Tab("Competition Arena"):
-                gr.Markdown(
-                    "Tab 4 placeholder - event timelines and venue mapping will be "
-                    "added separately."
-                )
+                tab4_arena.build(data, noc_filter, sport_filter, medal_filter)
             with gr.Tab("Machine Learning"):
                 gr.Markdown(
                     "ML tab placeholder - reserved for the teammate's model and W&B "
