@@ -1,0 +1,2 @@
+"""Gradio application entry point."""
+
