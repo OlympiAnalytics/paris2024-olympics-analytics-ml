@@ -1,0 +1,225 @@
+code,continent,iso_alpha,confidence
+AFG,Asia,AFG,high
+AHO,North America,,high
+AIN,Other,,low
+ALB,Europe,ALB,high
+ALG,Africa,DZA,high
+AND,Europe,AND,high
+ANG,Africa,AGO,high
+ANT,North America,ATG,high
+ARG,South America,ARG,high
+ARM,Asia,ARM,high
+ARU,North America,ABW,high
+ASA,Oceania,ASA,high
+AUS,Oceania,AUS,high
+AUT,Europe,AUT,high
+AZE,Asia,AZE,high
+BAH,North America,BHS,high
+BAN,Asia,BGD,high
+BAR,North America,BRB,high
+BDI,Africa,BDI,high
+BEL,Europe,BEL,high
+BEN,Africa,BEN,high
+BER,North America,BMU,high
+BHU,Asia,BTN,high
+BIH,Europe,BIH,high
+BIZ,North America,BLZ,high
+BLR,Europe,BLR,high
+BOC,Other,,low
+BOL,South America,BOL,high
+BOT,Africa,BOT,high
+BRA,South America,BRA,high
+BRN,Asia,BHR,high
+BRU,Asia,BRN,high
+BUL,Europe,BGR,high
+BUR,Africa,BFA,high
+CAF,Africa,CAF,high
+CAM,Asia,CAM,high
+CAN,North America,CAN,high
+CAY,North America,CAY,high
+CGO,Africa,CGO,high
+CHA,Africa,CHA,high
+CHI,South America,CHL,high
+CHN,Asia,CHN,high
+CIS,Other,,low
+CIV,Africa,CIV,high
+CMR,Africa,CMR,high
+COD,Africa,COD,high
+COK,Oceania,COK,high
+COL,South America,COL,high
+COM,Africa,COM,high
+COR,Asia,,high
+CPV,Africa,CPV,high
+CRC,North America,CRI,high
+CRO,Europe,HRV,high
+CUB,North America,CUB,high
+CYP,Europe,CYP,high
+CZE,Europe,CZE,high
+DEN,Europe,DNK,high
+DJI,Africa,DJI,high
+DMA,North America,DMA,high
+DOM,North America,DOM,high
+ECU,South America,ECU,high
+EGY,Africa,EGY,high
+EOR,Other,,low
+ERI,Africa,ERI,high
+ESA,North America,SLV,high
+ESP,Europe,ESP,high
+EST,Europe,EST,high
+ETH,Africa,ETH,high
+EUN,Other,,low
+FIJ,Oceania,FIJ,high
+FIN,Europe,FIN,high
+FRA,Europe,FRA,high
+FRG,Europe,DEU,high
+FSM,Oceania,FSM,high
+GAB,Africa,GAB,high
+GAM,Africa,GMB,high
+GBR,Europe,GBR,high
+GBS,Africa,GNB,high
+GDR,Europe,DEU,high
+GEO,Asia,GEO,high
+GEQ,Africa,GEQ,high
+GER,Europe,DEU,high
+GHA,Africa,GHA,high
+GRE,Europe,GRC,high
+GRN,North America,GRD,high
+GUA,North America,GTM,high
+GUI,Africa,GUI,high
+GUM,Oceania,GUM,high
+GUY,South America,GUY,high
+HAI,North America,HTI,high
+HKG,Asia,HKG,high
+HON,North America,HON,high
+HUN,Europe,HUN,high
+INA,Asia,IDN,high
+IND,Asia,IND,high
+IOA,Other,,low
+IOP,Other,,low
+IRI,Asia,IRN,high
+IRL,Europe,IRL,high
+IRQ,Asia,IRQ,high
+ISL,Europe,ISL,high
+ISR,Asia,ISR,high
+ISV,North America,VIR,high
+ITA,Europe,ITA,high
+IVB,North America,VGB,high
+JAM,North America,JAM,high
+JOR,Asia,JOR,high
+JPN,Asia,JPN,high
+KAZ,Asia,KAZ,high
+KEN,Africa,KEN,high
+KGZ,Asia,KGZ,high
+KIR,Oceania,KIR,high
+KOR,Asia,KOR,high
+KOS,Europe,XKX,high
+KSA,Asia,SAU,high
+KUW,Asia,KWT,high
+LAO,Asia,LAO,high
+LAT,Europe,LVA,high
+LBA,Africa,LBA,high
+LBN,Asia,LBN,high
+LBR,Africa,LBR,high
+LCA,North America,LCA,high
+LES,Africa,LES,high
+LIE,Europe,LIE,high
+LTU,Europe,LTU,high
+LUX,Europe,LUX,high
+MAD,Africa,MDG,high
+MAR,Africa,MAR,high
+MAS,Asia,MYS,high
+MAW,Africa,MWI,high
+MDA,Europe,MDA,high
+MDV,Asia,MDV,high
+MEX,North America,MEX,high
+MGL,Asia,MNG,high
+MHL,Oceania,MHL,high
+MKD,Europe,MKD,high
+MLI,Africa,MLI,high
+MLT,Europe,MLT,high
+MNE,Europe,MNE,high
+MON,Europe,MON,high
+MOZ,Africa,MOZ,high
+MRI,Africa,MUS,high
+MTN,Africa,MRT,high
+MYA,Asia,MMR,high
+NAM,Africa,NAM,high
+NCA,North America,NIC,high
+NED,Europe,NLD,high
+NEP,Asia,NEP,high
+NGR,Africa,NGA,high
+NIG,Africa,NER,high
+NOR,Europe,NOR,high
+NRU,Oceania,NRU,high
+NZL,Oceania,NZL,high
+OAR,Other,RUS,low
+OMA,Asia,OMN,high
+PAK,Asia,PAK,high
+PAN,North America,PAN,high
+PAR,South America,PRY,high
+PER,South America,PER,high
+PHI,Asia,PHL,high
+PLE,Asia,PSE,high
+PLW,Oceania,PLW,high
+PNG,Oceania,PNG,high
+POL,Europe,POL,high
+POR,Europe,PRT,high
+PRK,Asia,PRK,high
+PUR,North America,PRI,high
+QAT,Asia,QAT,high
+ROC,Other,RUS,low
+ROT,Other,,low
+ROU,Europe,ROU,high
+RSA,Africa,ZAF,high
+RUS,Europe,RUS,low
+RWA,Africa,RWA,high
+SAM,Oceania,SAM,high
+SCG,Europe,SRB,high
+SEN,Africa,SEN,high
+SEY,Africa,SEY,high
+SGP,Asia,SGP,high
+SKN,North America,KNA,high
+SLE,Africa,SLE,high
+SLO,Europe,SVN,high
+SMR,Europe,SMR,high
+SOL,Oceania,SLB,high
+SOM,Africa,SOM,high
+SRB,Europe,SRB,high
+SRI,Asia,LKA,high
+SSD,Africa,SSD,high
+STP,Africa,STP,high
+SUD,Africa,SUD,high
+SUI,Europe,CHE,high
+SUR,South America,SUR,high
+SVK,Europe,SVK,high
+SWE,Europe,SWE,high
+SWZ,Africa,SWZ,high
+SYR,Asia,SYR,high
+TAN,Africa,TZA,high
+TCH,Europe,,high
+TGA,Oceania,TGA,high
+THA,Asia,THA,high
+TJK,Asia,TJK,high
+TKM,Asia,TKM,high
+TLS,Asia,TLS,high
+TOG,Africa,TOG,high
+TPE,Asia,TWN,high
+TTO,North America,TTO,high
+TUN,Africa,TUN,high
+TUR,Asia,TUR,high
+TUV,Oceania,TUV,high
+UAE,Asia,ARE,high
+UGA,Africa,UGA,high
+UKR,Europe,UKR,high
+URS,Other,,low
+URU,South America,URY,high
+USA,North America,USA,high
+UZB,Asia,UZB,high
+VAN,Oceania,VAN,high
+VEN,South America,VEN,high
+VIE,Asia,VNM,high
+VIN,North America,VCT,high
+YEM,Asia,YEM,high
+YUG,Europe,,high
+ZAM,Africa,ZAM,high
+ZIM,Africa,ZIM,high
