@@ -1,0 +1,18 @@
+program: training/train.py
+method: bayes
+metric:
+  name: top3_gain_over_baseline
+  goal: maximize
+parameters:
+  n_estimators:
+    values: [100, 200, 400]
+  max_depth:
+    values: [6, 8, 10, 12, 16, 24]
+  min_samples_leaf:
+    values: [2, 3, 5, 8, 12, 20]
+command:
+  - ${env}
+  - ${interpreter}
+  - ${program}
+  - --no-save
+  - ${args}
