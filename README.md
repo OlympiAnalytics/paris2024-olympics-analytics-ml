@@ -71,12 +71,12 @@ Known data caveats:
 │   └── deploy_space.ps1
 ├── data/
 │   ├── athletes.csv
+│   ├── coaches.csv                # not loaded
 │   ├── events.csv
 │   ├── medallists.csv
 │   ├── medals.csv
 │   ├── medals_total.csv
 │   ├── nocs.csv
-│   ├── coaches.csv                # not loaded
 │   ├── noc_continent.csv
 │   ├── schedules.csv
 │   ├── schedules_preliminary.csv  # not loaded
