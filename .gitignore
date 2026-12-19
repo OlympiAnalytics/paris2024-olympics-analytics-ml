@@ -3,4 +3,24 @@
 __pycache__/
 .venv/
 venv/
+.env
+.env.*
+!.env.example
 wandb/
+*.log
+.gradio/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local training and generated artifacts
+artifacts/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.onnx
