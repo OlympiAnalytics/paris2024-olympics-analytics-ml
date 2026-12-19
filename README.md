@@ -111,6 +111,13 @@ Install the test dependency and run the test suite with:
 
 ```powershell
 python -m pip install -r requirements-dev.txt
+$env:GRADIO_ANALYTICS_ENABLED = "False"
+$env:PYTEST_DISABLE_PLUGIN_AUTOLOAD = "1"
+$env:JOBLIB_MULTIPROCESSING = "0"
+$env:LOKY_MAX_CPU_COUNT = "1"
+$env:OPENBLAS_NUM_THREADS = "1"
+$env:OMP_NUM_THREADS = "1"
+$env:MKL_NUM_THREADS = "1"
 python -m pytest
 ```
 
