@@ -1,4 +1,5 @@
 """Gradio application entry point for the analytics dashboard."""
+from tabs.tab5_ai import build_ai_tab
 
 import gradio as gr
 
@@ -59,11 +60,8 @@ def build_app() -> gr.Blocks:
                 tab3_athletes.build(data, noc_filter, sport_filter, medal_filter)
             with gr.Tab("Competition Arena"):
                 tab4_arena.build(data, noc_filter, sport_filter, medal_filter)
-            with gr.Tab("Machine Learning"):
-                gr.Markdown(
-                    "ML tab placeholder - reserved for the teammate's model and W&B "
-                    "integration."
-                )
+            with gr.Tab("🤖 AI Predictor"):
+                build_ai_tab()
 
     return demo
 

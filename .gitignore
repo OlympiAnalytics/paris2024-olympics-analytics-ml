@@ -1,5 +1,6 @@
-__pycache__/
+*.pkl
 *.pyc
+__pycache__/
+.venv/
 venv/
 wandb/
-*.pkl
