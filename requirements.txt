@@ -1,3 +1,7 @@
 gradio==6.33.1
 pandas==2.3.3
 plotly==6.5.0
+joblib==1.6.0
+numpy==2.5.5
+scikit-learn==1.10.0
+wandb==0.32.0
