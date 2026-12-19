@@ -3,6 +3,19 @@
 Create a Gradio Space on Hugging Face and copy its Git URL. The app expects the
 Space's default branch to be `main`.
 
+Before the first push, create a Hugging Face access token with write access to
+the Space. Activate the environment that has the Hugging Face CLI installed and
+authenticate interactively:
+
+```powershell
+hf auth login
+```
+
+Paste the token at the prompt and approve adding it to Git credentials if asked.
+Do not put the token in the Space URL, script, README, or repository. If Git
+continues using an old password, remove the saved `huggingface.co` credential
+from Windows Credential Manager, authenticate again, and retry.
+
 From the project root, run the staging helper in PowerShell:
 
 ```powershell
