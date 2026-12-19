@@ -1,12 +1,14 @@
 import time
 
 import gradio as gr
+import spaces
 
 from inference.config import GENDERS
 from inference.wandb_logger import log_feedback, log_prediction, new_query_id
 from ml.predict import recommend
 
 
+@spaces.GPU
 def _run(height, age, gender):
     inputs = {"height_cm": height, "age": age, "gender": gender}
     t0 = time.perf_counter()

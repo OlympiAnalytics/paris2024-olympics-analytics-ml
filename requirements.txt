@@ -4,3 +4,4 @@ joblib==1.6.0
 numpy==2.5.5
 scikit-learn==1.10.0
 wandb==0.32.0
+spaces==0.52.1
