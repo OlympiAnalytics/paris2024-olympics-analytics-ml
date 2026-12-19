@@ -45,6 +45,15 @@ $dataFiles = @(
 )
 
 try {
+    git lfs version
+    if ($LASTEXITCODE -ne 0) {
+        throw "Git LFS is required. Install Git LFS, run 'git lfs install', and retry."
+    }
+    git xet --version
+    if ($LASTEXITCODE -ne 0) {
+        throw "Git Xet is required for the model artifact. Install it with 'winget install git-xet', restart the terminal, then run 'git xet install'."
+    }
+
     git clone $SpaceUrl $stagePath
     if ($LASTEXITCODE -ne 0) {
         throw "Could not clone the Space repository."
@@ -74,8 +83,15 @@ try {
     }
 
     Get-ChildItem -LiteralPath $stagePath -Force |
-        Where-Object { $_.Name -ne ".git" } |
+        Where-Object {
+            $_.Name -ne ".git" -and $_.Name -ne ".gitattributes"
+        } |
         Remove-Item -Recurse -Force
+
+    git -C $stagePath lfs track models/sport_model.joblib
+    if ($LASTEXITCODE -ne 0) {
+        throw "Could not configure Xet-compatible tracking for the model artifact."
+    }
 
     $filesToCopy = @($runtimeFiles)
     foreach ($dataFile in $dataFiles) {
@@ -110,6 +126,14 @@ try {
     }
     elseif ($diffExitCode -ne 0) {
         throw "Could not inspect staged Space changes."
+    }
+
+    $lfsFiles = @(git -C $stagePath lfs ls-files --name-only)
+    if (
+        $LASTEXITCODE -ne 0 -or
+        $lfsFiles -notcontains "models/sport_model.joblib"
+    ) {
+        throw "The model artifact is not tracked by Git LFS; refusing to push a raw binary."
     }
 
     git -C $stagePath push --set-upstream space main
